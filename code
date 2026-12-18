@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vankalapati Narendra Kumar - Resume</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 10mm 13mm 9mm 13mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      background: #ffffff;
+      color: #000000;
+      font-family: "Times New Roman", "Georgia", serif;
+      font-size: 9.15pt;
+      line-height: 1.28;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding-bottom: 5pt;
+      border-bottom: 1.5pt solid #000000;
+      margin-bottom: 7pt;
+    }
+
+    h1 {
+      font-size: 18pt;
+      font-weight: 700;
+      letter-spacing: 1.1pt;
+      text-transform: uppercase;
+      margin-bottom: 3pt;
+      line-height: 1.1;
+    }
+
+    .contact-line {
+      font-size: 8.6pt;
+      line-height: 1.35;
+    }
+
+    .sep {
+      margin: 0 5pt;
+      font-weight: 400;
+    }
+
+    /* Section Headings */
+    section {
+      margin-bottom: 7.5pt;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 10pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7pt;
+      border-bottom: 0.85pt solid #000000;
+      padding-bottom: 1.5pt;
+      margin-bottom: 4pt;
+    }
+
+    p {
+      text-align: justify;
+      hyphens: none;
+    }
+
+    /* Flex Row for Headers/Meta */
+    .entry {
+      margin-bottom: 4pt;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10pt;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 9.2pt;
+    }
+
+    .entry-meta {
+      font-weight: 700;
+      font-size: 8.7pt;
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    .entry-sub {
+      font-style: italic;
+      font-size: 8.85pt;
+    }
+
+    .entry-sub-meta {
+      font-style: italic;
+      font-size: 8.6pt;
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    /* Bullet Lists */
+    ul {
+      padding-left: 14pt;
+      margin-top: 1.5pt;
+    }
+
+    li {
+      margin-bottom: 2.2pt;
+      text-align: left;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Compact Key-Value Lists */
+    .kv-list {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 0;
+    }
+
+    .kv-list li {
+      margin-bottom: 2.3pt;
+      line-height: 1.3;
+    }
+
+    .kv-label {
+      font-weight: 700;
+    }
+
+    /* Two-column grid for Mini Projects */
+    .mini-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      row-gap: 2.2pt;
+    }
+
+    /* Education Table-like spacing */
+    .edu-entry {
+      margin-bottom: 3.8pt;
+    }
+
+    .edu-entry:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Declaration */
+    .declaration-text {
+      font-size: 8.9pt;
+      margin-bottom: 10pt;
+      text-align: left;
+    }
+
+    .signature-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 8.9pt;
+      margin-top: 2pt;
+    }
+
+    .signature-name {
+      font-weight: 700;
+    }
+
+    /* Screen preview comfort */
+    @media screen {
+      body {
+        max-width: 210mm;
+        margin: 16px auto;
+        padding: 10mm 13mm 9mm 13mm;
+        border: 1px solid #000000;
+        background: #ffffff;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Vankalapati Narendra Kumar</h1>
+    <div class="contact-line">
+      A. Konduru, NTR District, Andhra Pradesh
+      <span class="sep">|</span>
+      Mobile: 8639118387
+      <span class="sep">|</span>
+      <a href="mailto:vankalapatinarendrakumar959@gmail.com">vankalapatinarendrakumar959@gmail.com</a>
+    </div>
+    <div class="contact-line">
+      LinkedIn: <a href="https://www.linkedin.com/in/vankalapati-narendra-kumar-172b78374/">linkedin.com/in/vankalapati-narendra-kumar-172b78374</a>
+      <span class="sep">|</span>
+      GitHub: <a href="https://github.com/vankalapatinarendrakumar959-cpu">github.com/vankalapatinarendrakumar959-cpu</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Career Objective</h2>
+    <p>
+      Enthusiastic and motivated B.Tech student specializing in Computer Science and Engineering with Artificial Intelligence and Machine Learning, aspiring to build a career as an AI and ML Engineer. Possess foundational knowledge of C, Java, Python, HTML, CSS, and MySQL, along with an interest in machine learning, data analytics, and intelligent applications. Eager to apply programming and analytical skills to solve real-world problems, gain practical industry experience, and contribute to innovative technology solutions.
+    </p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="edu-entry">
+      <div class="entry-row">
+        <span class="entry-title">Bachelor of Technology (B.Tech) &mdash; Computer Science and Engineering (AI &amp; ML)</span>
+        <span class="entry-meta">Expected Graduation: 2028</span>
+      </div>
+      <div class="entry-row">
+        <span class="entry-sub">Lakireddy Bali Reddy College of Engineering, Mylavaram</span>
+        <span class="entry-sub-meta">Current CGPA: 8.99</span>
+      </div>
+    </div>
+    <div class="edu-entry">
+      <div class="entry-row">
+        <span class="entry-title">Intermediate &mdash; Vikas Junior College, Vissannapeta</span>
+        <span class="entry-meta">Percentage: 95.9%</span>
+      </div>
+    </div>
+    <div class="edu-entry">
+      <div class="entry-row">
+        <span class="entry-title">Secondary School Education &mdash; ZPHS Kambhampadu</span>
+        <span class="entry-meta">Percentage: 92%</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <ul class="kv-list">
+      <li><span class="kv-label">Programming Languages:</span> C, Java, Python</li>
+      <li><span class="kv-label">Web Technologies:</span> HTML, CSS</li>
+      <li><span class="kv-label">Database Management:</span> MySQL</li>
+      <li><span class="kv-label">Core Interests:</span> Artificial Intelligence, Machine Learning, Data Analytics</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Internship Experience</h2>
+    <div class="entry">
+      <div class="entry-row">
+        <span class="entry-title">CodeAlpha &mdash; Data Analytics Intern</span>
+        <span class="entry-meta">Domain: Data Analytics</span>
+      </div>
+      <ul>
+        <li>Completed an internship involving data analytics-related tasks and practical project work.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Major Projects</h2>
+    <ul>
+      <li>
+        <span class="kv-label">E-Commerce Fraud Detection Using Machine Learning:</span>
+        Developed a project focused on identifying potentially fraudulent e-commerce transactions using machine learning techniques.
+      </li>
+      <li>
+        <span class="kv-label">Smart Location Finder Web Application:</span>
+        Developed a web application designed to help users search for and identify locations through a location-based interface.
+      </li>
+      <li>
+        <span class="kv-label">Electricity Bill Management System:</span>
+        Designed a software application to manage electricity billing information and maintain customer billing records.
+      </li>
+      <li>
+        <span class="kv-label">Java Student Feedback System:</span>
+        Developed a Java-based application to collect, organize, and manage student feedback.
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Mini Projects and Technical Tasks</h2>
+    <ul class="kv-list mini-grid">
+      <li><span class="kv-label">Python and Data Analytics:</span> CodeAlpha Web Scraping, Exploratory Data Analysis, Data Visualization</li>
+      <li><span class="kv-label">Application Development:</span> Product Store, Calculator Application, BMI Calculator, Fixed Deposit Calculator</li>
+      <li><span class="kv-label">Web Development:</span> Gallery Web Application, Digital Time Application</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul class="kv-list">
+      <li><span class="kv-label">NPTEL:</span> The Joy of Computing Using Python (Silver Medal), Introduction to Internet of Things</li>
+      <li><span class="kv-label">Infosys Springboard:</span> ReactJS, Programming in C, Data Structures and Algorithms, MEAN Stack Development, Learning MongoDB, Node.js, React Web Development</li>
+      <li><span class="kv-label">Cisco:</span> HTML Essentials, CSS Essentials</li>
+      <li><span class="kv-label">CodeAlpha:</span> Data Analytics Internship Certificate</li>
+      <li><span class="kv-label">Scaler:</span> Database Management Systems</li>
+      <li><span class="kv-label">Simplilearn and Other Learning Platforms:</span> MySQL Certification (upGrad), Intellipaat Certification, Introduction to Agent Skills, My Bharat Certification, English Certification Courses I and II</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Achievements</h2>
+    <ul>
+      <li>Selected as a Semi-Finalist in Amaravati Quantum Valley along with team members.</li>
+      <li>Participated in the Smart India Hackathon (SIH) and was selected at the college-level selection round.</li>
+      <li>Achieved a Silver Medal in the NPTEL certification examination for <em>The Joy of Computing Using Python</em>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Personal Details</h2>
+    <ul class="kv-list">
+      <li><span class="kv-label">Languages Known:</span> Telugu, English, Hindi</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Declaration</h2>
+    <p class="declaration-text">
+      I hereby declare that the information provided above is true and correct to the best of my knowledge.
+    </p>
+    <div class="signature-row">
+      <span>Place: A. Konduru</span>
+      <span class="signature-name">Vankalapati Narendra Kumar</span>
+    </div>
+  </section>
+</body>
+</html>
